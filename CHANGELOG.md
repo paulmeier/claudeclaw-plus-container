@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.18.0](https://github.com/paulmeier/claudeclaw-plus-container/compare/v1.17.0...v1.18.0) (2026-12-15)
+
+
+### Features
+
+* bump ClaudeClaw+ to fa1525d ([#59](https://github.com/paulmeier/claudeclaw-plus-container/issues/59)) ([a0c5ef7](https://github.com/paulmeier/claudeclaw-plus-container/commit/a0c5ef730ac3a89ca4450941a7d0f3ccd76a45e3))
+
 ## [1.17.0](https://github.com/paulmeier/claudeclaw-plus-container/compare/v1.16.0...v1.17.0) (2026-12-07)
 
 
