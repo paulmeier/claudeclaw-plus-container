@@ -76,7 +76,14 @@ RUN npm install -g @anthropic-ai/claude-code pnpm
 # PEP 668 or silently land in the writable image layer. The corresponding
 # directories are created at runtime by entrypoint.sh (the volume doesn't
 # exist at image-build time, so mkdir must happen there).
+#
+# CLAUDE_CONFIG_DIR moves Claude Code's own state file from /root/.claude.json
+# (outside the volume, lost on recreation) to /root/.claude/.claude.json.
+# ClaudeClaw+'s trust-prompt self-heal does not follow CLAUDE_CONFIG_DIR, so
+# PLUS_CLAUDE_CONFIG_PATH has to name the same file; keep the two in step.
 ENV IS_SANDBOX=1 \
+    CLAUDE_CONFIG_DIR=/root/.claude \
+    PLUS_CLAUDE_CONFIG_PATH=/root/.claude/.claude.json \
     TMPDIR=/root/.claude/tmp \
     NPM_CONFIG_PREFIX=/root/.claude/npm-global \
     NPM_CONFIG_CACHE=/root/.claude/npm-cache \
