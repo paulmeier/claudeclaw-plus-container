@@ -318,6 +318,7 @@ Everything is stored in the `claudeclaw-plus-data` named volume at `/root/.claud
 
 | Path                       | Contents                                |
 | -------------------------- | --------------------------------------- |
+| `.claude.json`             | Claude Code's own state (onboarding, folder trust, MCP servers) |
 | `claudeclaw/settings.json` | Your configuration                      |
 | `claudeclaw/logs/`         | Job and session logs                    |
 | `claudeclaw/jobs/`         | Scheduled job definitions               |
